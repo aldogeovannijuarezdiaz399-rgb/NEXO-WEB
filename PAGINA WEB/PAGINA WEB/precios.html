@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>NEXO | Precios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">NEXO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="producto.html">Producto</a></li>
+        <li><a href="precios.html">Precios</a></li>
+        <li><a href="nosotros.html">Sobre nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>Planes y precios</h1>
+    <p>Opciones accesibles pensadas para estudiantes y profesionales</p>
+</header>
+
+<section class="prices fade">
+    <div class="price-card">
+        <h3>Básico</h3>
+        <p class="price">$499 MXN</p>
+        <ul>
+            <li>✔ Dispositivo NEXO</li>
+            <li>✔ Uso personal</li>
+            <li>✔ Soporte básico</li>
+        </ul>
+        <a href="index.html#contacto" class="btn">Me interesa</a>
+    </div>
+
+    <div class="price-card featured">
+        <h3>Estudiante</h3>
+        <p class="price">$399 MXN</p>
+        <ul>
+            <li>✔ Precio especial</li>
+            <li>✔ Diseño portátil</li>
+            <li>✔ Ideal para estudio</li>
+        </ul>
+        <a href="index.html#contacto" class="btn">Elegir plan</a>
+    </div>
+
+    <div class="price-card">
+        <h3>Profesional</h3>
+        <p class="price">$699 MXN</p>
+        <ul>
+            <li>✔ Uso prolongado</li>
+            <li>✔ Oficinas y docentes</li>
+            <li>✔ Soporte prioritario</li>
+        </ul>
+        <a href="index.html#contacto" class="btn">Contratar</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 NEXO | Proyecto de emprendimiento</p>
+</footer>
+
+<li><a href="precios.html" class="active">Precios</a></li>
+
+<script>
+    window.addEventListener("scroll", () => {
+        document.querySelector(".navbar")
+            .classList.toggle("scrolled", window.scrollY > 20);
+    });
+</script>
+
+</body>
+</html>
